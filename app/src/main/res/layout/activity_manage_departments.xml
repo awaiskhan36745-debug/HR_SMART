@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F2F5FA"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Manage Departments"
+        android:textColor="#174EA6"
+        android:textSize="26sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:layout_marginBottom="16dp"
+        android:text="Tap a department to rename it. Long-press to delete."
+        android:textColor="#64748B"
+        android:textSize="14sp" />
+
+    <EditText
+        android:id="@+id/etDepartmentName"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:hint="New department name"
+        android:inputType="textCapWords"
+        android:padding="12dp" />
+
+    <Button
+        android:id="@+id/btnAddDepartment"
+        android:layout_width="match_parent"
+        android:layout_height="54dp"
+        android:layout_marginTop="10dp"
+        android:backgroundTint="#1769AA"
+        android:text="Add Department"
+        android:textAllCaps="false"
+        android:textColor="#FFFFFF" />
+
+    <ListView
+        android:id="@+id/listDepartments"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginTop="16dp"
+        android:layout_weight="1"
+        android:background="#FFFFFF"
+        android:divider="#E2E8F0"
+        android:dividerHeight="1dp"
+        android:padding="8dp" />
+
+</LinearLayout>

@@ -1,3 +1,9 @@
+# Firebase configuration
+google-services.json
+
+# Local configuration
+local.properties
+
 # Android build files
 .gradle/
 build/
@@ -7,15 +13,14 @@ app/build/
 .idea/
 *.iml
 
-# Local configuration
-local.properties
+# Environment variables
+.env
+.env.*
 
-# Firebase configuration
-google-services.json
-
-# Private keys
+# Private signing keys
 *.jks
 *.keystore
 
-# Environment files
-.env
+# Service account credentials
+service-account*.json
+*-service-account.json

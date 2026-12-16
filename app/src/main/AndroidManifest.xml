@@ -11,6 +11,7 @@
         android:roundIcon="@mipmap/ic_launcher_round"
         android:supportsRtl="true"
         android:theme="@style/Theme.MyApplication">
+
         <provider
             android:name="androidx.core.content.FileProvider"
             android:authorities="${applicationId}.fileprovider"
@@ -21,75 +22,45 @@
                 android:name="android.support.FILE_PROVIDER_PATHS"
                 android:resource="@xml/file_paths" />
         </provider>
-        <activity
-            android:name=".EmployeeActivity"
-            android:exported="false" />
-        <activity
-            android:name=".ManageRecruitmentActivity"
-            android:exported="false" />
-        <activity
-            android:name=".JobBrowseActivity"
-            android:exported="false" />
-        <activity
-            android:name=".MyProfileActivity"
-            android:exported="false" />
-        <activity
-            android:name=".CheckInOutActivity"
-            android:exported="false" />
-        <activity
-            android:name=".PerformanceReviewActivity"
-            android:exported="false" />
-        <activity
-            android:name=".AnnouncementActivity"
-            android:exported="false" />
-        <activity
-            android:name=".ManageDepartmentsActivity"
-            android:exported="false" />
-        <activity
-            android:name=".MySalarySlipsActivity"
-            android:exported="false" />
-        <activity
-            android:name=".AdminReportsActivity"
-            android:exported="false" />
-        <activity
-            android:name=".SystemActivity"
-            android:exported="false" />
-        <activity
-            android:name=".ApplyLeaveActivity"
-            android:exported="false" />
-        <activity
-            android:name=".CreateHrManagerActivity"
-            android:exported="false" />
-        <activity
-            android:name=".DashboardActivity"
-            android:exported="false" />
-        <activity
-            android:name=".ManageAttendanceActivity"
-            android:exported="false" />
-        <activity
-            android:name=".ManageLeaveActivity"
-            android:exported="false" />
-        <activity
-            android:name=".ManagePayrollActivity"
-            android:exported="false" />
 
-        <activity
-            android:name=".SignupActivity"
-            android:exported="false" />
-        <activity
-            android:name=".ManageRolesActivity"
-            android:exported="false" />
+        <activity android:name=".EmployeeActivity" android:exported="false" />
+        <activity android:name=".ManageRecruitmentActivity" android:exported="false" />
+        <activity android:name=".JobBrowseActivity" android:exported="false" />
+        <activity android:name=".MyProfileActivity" android:exported="false" />
+        <activity android:name=".CheckInOutActivity" android:exported="false" />
+        <activity android:name=".PerformanceReviewActivity" android:exported="false" />
+        <activity android:name=".AnnouncementActivity" android:exported="false" />
+        <activity android:name=".ManageDepartmentsActivity" android:exported="false" />
+        <activity android:name=".MySalarySlipsActivity" android:exported="false" />
+        <activity android:name=".AdminReportsActivity" android:exported="false" />
+        <activity android:name=".SystemActivity" android:exported="false" />
+        <activity android:name=".ApplyLeaveActivity" android:exported="false" />
+        <activity android:name=".CreateHrManagerActivity" android:exported="false" />
+        <activity android:name=".DashboardActivity" android:exported="false" />
+        <activity android:name=".ManageAttendanceActivity" android:exported="false" />
+        <activity android:name=".ManageLeaveActivity" android:exported="false" />
+        <activity android:name=".ManagePayrollActivity" android:exported="false" />
+        <activity android:name=".SignupActivity" android:exported="false" />
+        <activity android:name=".ManageRolesActivity" android:exported="false" />
+
+        <!-- Existing Main Screen -->
         <activity
             android:name=".MainActivity"
-            android:exported="true"
-            android:windowSoftInputMode="adjustResize">
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+
+        <!-- Splash Screen: Launcher -->
+        <activity
+            android:name=".SplashActivity"
+            android:exported="true">
 
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
-
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
+
         </activity>
+
     </application>
 
 </manifest>
